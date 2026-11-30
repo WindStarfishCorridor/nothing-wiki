@@ -63,7 +63,7 @@ Once the server starts, open your browser and navigate to `http://localhost:3000
 
 ### 📚 Ready to build your knowledge base?
 
-[![Explore Wiki](https://img.shields.io/badge/📖_EXPLORE_THE_WIKI-0f2027?style=for-the-badge&logoColor=white)](https://share.google/pL4fvQJfdz1pOMmbm)
+[![Explore Wiki](https://img.shields.io/badge/📖_EXPLORE_THE_WIKI-0f2027?style=for-the-badge&logoColor=white)](https://share.google/N0rAulGBvDlsPg35W)
 
 </div>
 
@@ -83,7 +83,7 @@ The content structure itself is highly flexible. You can organize your notes usi
 
 ### ⚙️ Need a detailed walkthrough?
 
-[![View Guide](https://img.shields.io/badge/🛠️_VIEW_SETUP_GUIDE-2c5364?style=for-the-badge&logoColor=white)](https://share.google/pL4fvQJfdz1pOMmbm)
+[![View Guide](https://img.shields.io/badge/🛠️_VIEW_SETUP_GUIDE-2c5364?style=for-the-badge&logoColor=white)](https://share.google/N0rAulGBvDlsPg35W)
 
 </div>
 
@@ -107,7 +107,7 @@ The plugin system is designed to be non-intrusive. If you don't need a specific 
 
 ### 🚀 Start your journey today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/pL4fvQJfdz1pOMmbm)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/N0rAulGBvDlsPg35W)
 
 </div>
 
